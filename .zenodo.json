@@ -1,0 +1,29 @@
+{
+  "title": "Code and audit log for: When Outage Messages Mislead: Explainable Nowcasting of Revisions and Physical Overstatement in European Generation Unavailability Reports",
+  "upload_type": "software",
+  "description": "Reconstruction pipeline, final-results scripts and notebook, historical analysis notebook, audit log with final result manifest, result tables, figures, and literature-search records for the article. ENTSO-E Transparency Platform data are not redistributed; download scripts, a data manifest with checksums, and instructions are included.",
+  "creators": [
+    {
+      "name": "Sutrisno, Tri",
+      "affiliation": "Universitas Tarumanagara",
+      "orcid": "0009-0000-7988-5427"
+    },
+    {
+      "name": "Anggaini, Dwi",
+      "affiliation": "Institut Teknologi PLN",
+      "orcid": "0000-0002-2160-7405"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ENTSO-E",
+    "REMIT",
+    "generation unavailability",
+    "nowcasting",
+    "positive-unlabeled learning",
+    "bitemporal data",
+    "SHAP"
+  ],
+  "access_right": "open",
+  "version": "1.0.0"
+}
