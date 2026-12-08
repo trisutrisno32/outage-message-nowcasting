@@ -1,0 +1,16 @@
+,0
+physical_S_stored_vs_recomputed_mismatch,0
+physical_obs_mismatch,0
+dispatch_run30_maxabs,0.0
+dispatch_run30_nan_mismatch,0
+dispatch_runpre_mismatch,0
+"lost1_eq_max(K_u-cap1,0)",True
+full_eq_cap1<=0.01K_u,True
+lostfrac_eq,True
+asof_share_maxabs,3.3306690738754696e-15
+asof_label_mismatch,0
+asof_n,370849
+h_over_maxabs,0.0
+h_ext_maxabs,0.0
+h_cxl_maxabs,0.0
+h_nver_maxabs,0.0

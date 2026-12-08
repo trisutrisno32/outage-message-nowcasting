@@ -1,0 +1,10 @@
+set,n,S=1,S=1 %
+All first versions,370849,32628,8.8
+  with G>=6,241546,32628,13.51
+Training (p<2022),219619,24557,11.18
+  overstatement label matured <2022,214187,23766,11.1
+  chain labels matured <2022,213938,23716,11.09
+"  physical: G>=6, matured <2022",134701,23766,17.64
+Test (2022-2025),151230,8071,5.34
+  with G>=6,102146,8071,7.9
+  higher-observability subset,11626,1707,14.68

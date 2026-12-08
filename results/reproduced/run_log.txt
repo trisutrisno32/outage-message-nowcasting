@@ -1,0 +1,119 @@
+{'physical_label_mismatch': 0, 'dispatch_maxabs': 0.0, 'dispatch_missing_mismatch': 0, 'asof_share_maxabs': 5.329070518200751e-15, 'asof_label_mismatch': 0, 'h_over_maxabs': 0.0, 'h_ext_maxabs': 0.0, 'h_cxl_maxabs': 0.0, 'h_nver_maxabs': 0.0, 'n_messages': 370849}
+== s2 done in 95.3 s
+cutoff                             2021-01-01    2022-01-01
+links_truncated                  6.316440e+05  6.580990e+05
+links_full_available_before_cut  6.316440e+05  6.580990e+05
+links_identical                  6.316440e+05  6.580990e+05
+chain_n                          1.812250e+05  2.139380e+05
+chain_mismatch_vs_stored         0.000000e+00  0.000000e+00
+asof_n                           1.814030e+05  2.141870e+05
+asof_share_maxabs_vs_stored      5.329071e-15  5.329071e-15
+asof_label_mismatch_vs_stored    0.000000e+00  0.000000e+00
+physical_n                       1.814030e+05  2.141870e+05
+physical_truncated_vs_full       0.000000e+00  0.000000e+00
+physical_truncated_vs_stored     0.000000e+00  0.000000e+00
+dispatch_n                       1.882890e+05  2.196190e+05
+dispatch_maxabs_vs_stored        0.000000e+00  0.000000e+00
+dispatch_missing_mismatch        0.000000e+00  0.000000e+00
+dispatch_runpre_mismatch         0.000000e+00  0.000000e+00
+h_over_maxabs_vs_stored          0.000000e+00  0.000000e+00
+h_ext_maxabs_vs_stored           0.000000e+00  0.000000e+00
+h_cxl_maxabs_vs_stored           0.000000e+00  0.000000e+00
+h_nver_maxabs_vs_stored          0.000000e+00  0.000000e+00
+history_n                        1.882890e+05  2.196190e+05
+== s3 done in 29.4 s
+  task  iterations  AUC_refit  AUC_stored  max_abs_pred_diff  AUC_diff
+0  T1a         152   0.665289    0.667771           0.324972 -0.002482
+1  T1b         104   0.723012    0.724798           0.335927 -0.001785
+2  Tcx          90   0.737215    0.738429           0.534185 -0.001213
+3   T2         119   0.763073    0.763073           0.000000  0.000000
+== s4 done in 101.9 s
+                           est        lo        hi
+T1a AUC GBM           0.667771  0.618127  0.709893
+T1a AUC LR            0.638775  0.604866  0.670651
+T1a AUC Clim          0.576291  0.539487  0.608856
+T1a AUC Hist          0.670180  0.626154  0.704229
+T1a dAUC GBM-LR       0.028996 -0.014755  0.069954
+T1a dAUC GBM-Clim     0.091481  0.061695  0.118253
+T1a dAUC GBM-Hist    -0.002409 -0.049490  0.042040
+T1b AUC GBM           0.724798  0.688703  0.756822
+T1b AUC LR            0.674594  0.643312  0.701836
+T1b AUC Clim          0.576099  0.543979  0.603532
+T1b AUC Hist          0.658996  0.625439  0.683659
+T1b dAUC GBM-LR       0.050204  0.019799  0.079878
+T1b dAUC GBM-Clim     0.148699  0.102137  0.200719
+T1b dAUC GBM-Hist     0.065802  0.035074  0.101811
+Tcx AUC GBM           0.738429  0.698118  0.773026
+Tcx AUC LR            0.730301  0.700498  0.760208
+Tcx AUC Clim          0.548220  0.504028  0.590389
+Tcx AUC Hist          0.657528  0.614070  0.694065
+Tcx dAUC GBM-LR       0.008127 -0.012635  0.030539
+Tcx dAUC GBM-Clim     0.190208  0.146024  0.250069
+Tcx dAUC GBM-Hist     0.080901  0.059651  0.108024
+T2 AUC PU (all)       0.763073  0.713878  0.801130
+T2 AUC MSG (all)      0.758094  0.702297  0.807421
+T2 AUC Rev (all)      0.561805  0.398740  0.740607
+T2 AUC LR (all)       0.651336  0.510155  0.757535
+T2 AUC Hist (all)     0.640118  0.517665  0.720772
+T2 dAUC PU-Rev (all)  0.201268  0.007940  0.384347
+T2 AUC PU (DE)        0.784687  0.714695  0.837509
+T2 AUC MSG (DE)       0.783116  0.718073  0.835916
+T2 AUC Rev (DE)       0.654687  0.549044  0.749132
+T2 AUC LR (DE)        0.597431  0.471442  0.708756
+T2 AUC Hist (DE)      0.564223  0.439182  0.659129
+T2 dAUC PU-Rev (DE)   0.130000  0.051204  0.213958
+== s5 done in 87.6 s
+   task                        variant  iters       AUC
+0   T1a                             M1  177.0  0.664298
+1   T1a                             M2  153.0  0.654781
+2   T1a                             M3  125.0  0.673714
+3   T1a                             M5   81.0  0.645647
+4   T1a  M4 (main, stored predictions)    NaN  0.667771
+5   T1b                             M1   79.0  0.706930
+6   T1b                             M2   49.0  0.716541
+7   T1b                             M3  111.0  0.723465
+8   T1b                             M5   42.0  0.642343
+9   T1b  M4 (main, stored predictions)    NaN  0.724798
+10  Tcx                             M1   87.0  0.678019
+11  Tcx                             M2  100.0  0.680968
+12  Tcx                             M3   86.0  0.718404
+13  Tcx                             M5  124.0  0.638243
+14  Tcx  M4 (main, stored predictions)    NaN  0.738429
+15   T2                             M1  156.0  0.758094
+16   T2                             M2  197.0  0.708569
+17   T2                             M3  196.0  0.744859
+18   T2                             M5  116.0  0.595702
+19   T2  M4 (main, stored predictions)    NaN  0.763073
+== s6 done in 147.5 s
+   task country      n  ...      d_lo      d_hi  pooled_ge_own
+0   T1a      DE  47468  ... -0.038306  0.041836          False
+1   T1a      IT  88588  ... -0.167260 -0.032471           True
+2   T1a      NL   4301  ...  0.044357  0.111506          False
+3   T1a      PL  10873  ... -0.009959  0.065186           True
+4   T1b      DE  47468  ... -0.016748  0.055583           True
+5   T1b      IT  88588  ... -0.004272  0.046613          False
+6   T1b      NL   4301  ...  0.022838  0.124232           True
+7   T1b      PL  10873  ...  0.025034  0.114076           True
+8   Tcx      DE  47468  ...  0.015653  0.094015          False
+9   Tcx      IT  88588  ...  0.035028  0.101355           True
+10  Tcx      NL   4301  ...  0.138765  0.260133           True
+11  Tcx      PL  10873  ... -0.056915  0.073491           True
+12   T2      DE   4950  ...  0.071699  0.320804          False
+13   T2      IT   5642  ... -0.356479  0.067961           True
+14   T2      NL    282  ... -0.054712  0.349635          False
+15   T2      PL    752  ...  0.073968  0.261564           True
+
+[16 rows x 11 columns]
+== s7 done in 207.9 s
+                 analysis        target       n  ...        lo        hi  iterations
+0         capacity-stable  Rev. overst.  116884  ...  0.013496  0.054316         NaN
+1         capacity-stable     Extension  116884  ...  0.024390  0.100668         NaN
+2         capacity-stable    True canc.  116884  ...  0.054506  0.118935         NaN
+3         capacity-stable    Gen.-supp.    9249  ... -0.015024  0.140609         NaN
+4  previous-year capacity  Rev. overst.  151193  ... -0.046945  0.034201       121.0
+5  previous-year capacity     Extension  151193  ...  0.038751  0.106685        97.0
+6  previous-year capacity    True canc.  151193  ...  0.066083  0.116849       110.0
+7  previous-year capacity    Gen.-supp.   11626  ...  0.018949  0.367422       173.0
+
+[8 rows x 9 columns]
+timings (s): {"s1": 43.4, "s2": 95.3, "s3": 29.4, "s4": 101.9, "s5": 87.6, "s6": 147.5, "s7": 207.9}

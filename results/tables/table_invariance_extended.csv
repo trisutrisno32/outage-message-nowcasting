@@ -1,0 +1,25 @@
+,0,1
+cutoff,2021-01-01,2022-01-01
+first_versions_checked,188289,219619
+first_versions_identical,188289,219619
+chain_labels_checked,181225,213938
+chain_mismatches,0,0
+version_counts_checked,181225,213938
+version_count_mismatches,0,0
+overstatement_labels_checked,181403,214187
+overstatement_max_abs_diff,5.329070518200751e-15,3.3306690738754696e-15
+overstatement_label_mismatches,0,0
+physical_labels_checked,181403,214187
+physical_mismatch_trunc_vs_full,0,0
+physical_recomputed_vs_stored,5817,5818
+dispatch_checked,188289,219619
+dispatch_max_abs_diff,0.0,0.0
+dispatch_missing_mismatch,0,0
+feat_h_over_max_abs_diff,0.0,0.0
+feat_h_ext_max_abs_diff,0.0,0.0
+feat_h_cxl_max_abs_diff,0.0,0.0
+feat_h_nver_max_abs_diff,0.0,0.0
+dispatch_recomputed_vs_stored_max_abs_diff,0.0,0.0
+physical_note,stored label uses 0.05*K_year (publication-year capacity) in threshold; reimplementation with K_u differs for 5818 msgs; with K_year differs for 49 msgs (missing K_year),stored label uses 0.05*K_year (publication-year capacity) in threshold; reimplementation with K_u differs for 5818 msgs; with K_year differs for 49 msgs (missing K_year)
+physical_recomputed_Kyear_vs_stored,,49.0
+links_available_before_cut_identical,,658099/658099

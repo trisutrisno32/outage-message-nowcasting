@@ -1,0 +1,10 @@
+,0
+units_in_sample,667.0
+units_constant,409.0
+units_changed,258.0
+units_changed_gt5pct,169.0
+max_rel_change,0.993230950381103
+max_abs_change_MW,17901.209589041096
+msgs_year_cap_diff_gt1pct,0.1114200119185976
+msgs_year_cap_diff_gt5pct,0.047890111608767987
+msgs_in_units_changed_gt5pct,0.1568347224881286
