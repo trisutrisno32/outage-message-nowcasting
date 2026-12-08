@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "Code and audit log for: When Outage Messages Mislead: Explainable Nowcasting of Revisions and Physical Overstatement in European Generation Unavailability Reports"
+type: software
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+authors:
+  - family-names: Sutrisno
+    given-names: Tri
+    affiliation: "Department of Information Systems, Faculty of Information Technology, Universitas Tarumanagara, Jakarta, Indonesia"
+    orcid: "https://orcid.org/0009-0000-7988-5427"
+    email: tris@fti.untar.ac.id
+  - family-names: Anggaini
+    given-names: Dwi
+    affiliation: "Department of Electrical Engineering, Institut Teknologi PLN, Jakarta, Indonesia"
+    orcid: "https://orcid.org/0000-0002-2160-7405"
+    email: dwi_anggaini@itpln.ac.id
+keywords:
+  - ENTSO-E
+  - REMIT
+  - generation unavailability
+  - nowcasting
+  - positive-unlabeled learning
+  - bitemporal data
+  - SHAP

@@ -1,0 +1,13 @@
+# Versions used for the analyses reported in the article (Python 3.13)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+duckdb==2.0.1
+pyarrow==26.0.1
+shap==0.54.1
+matplotlib==3.11.2
+statsmodels==0.15.0
+requests
+# Only needed to re-run superseded exploratory cells of notebooks/analysis_full_history.ipynb:
+# lightgbm, lifelines, linearmodels

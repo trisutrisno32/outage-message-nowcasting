@@ -1,0 +1,31 @@
+import duckdb, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt, matplotlib.dates as mdates
+plt.rcParams.update({'font.size':9.5,'axes.spines.top':False,'axes.spines.right':False,'axes.edgecolor':'#999','xtick.color':'#666','ytick.color':'#666','axes.grid':True,'grid.color':'#e6e6e6','grid.linewidth':0.6,'axes.axisbelow':True})
+c=duckdb.connect('db.duckdb',read_only=True)
+U='11WD7VOLK5S-HKVM'; EV='J9MZfR3xBETb2rWFAc-MJA'; t0,t1='2022-12-15 12:00','2022-12-23 00:00'
+v=c.sql(f"select ver,ts0,ts1,cap,pub,st from outv where ev='{EV}' order by ver").df()
+oth=c.sql(f"select ev,ver,ts0,ts1,cap,pub,st,old from outv where unit='{U}' and ts0<timestamp '{t1}' and ts1>timestamp '{t0}' and ev<>'{EV}' order by ts0").df()
+print(oth.to_string())
+h=pd.DataFrame({'h':pd.date_range(t0,t1,freq='h',inclusive='left')})
+c.register('hh',h)
+d=c.sql(f"""select hh.h, g.g, e.cap_min ex, r.cap_min rt from hh left join (select h,g from gen_h where unit='{U}') g using(h)
+ left join (select h,cap_min from av_expost where unit='{U}') e using(h) left join (select h,cap_min from av_rt where unit='{U}') r using(h) order by 1""").df()
+K=c.sql(f"select mcap from mcap_uy where unit='{U}' and yr=2022").fetchall()[0][0]
+d['aex']=d.ex.fillna(K).clip(upper=K); d['art']=d.rt.fillna(K).clip(upper=K)
+fig,ax=plt.subplots(2,1,figsize=(9,5.4),sharex=True,gridspec_kw={'height_ratios':[1,1.3]})
+for i,r in v.iterrows():
+    y=len(v)-i
+    ax[0].plot([r.ts0,r.ts1],[y,y],lw=7,color='#257de0',solid_capstyle='butt')
+    ax[0].plot([r.pub],[y],marker='v',ms=9,color='#f47230',zorder=3)
+    ax[0].text(pd.Timestamp(t0)+pd.Timedelta(hours=2),y,f'v{int(r.ver)}',va='center',fontsize=9,color='#191919')
+ax[0].set_yticks([]); ax[0].set_ylim(0.3,len(v)+0.7); ax[0].grid(axis='y',visible=False)
+ax[0].plot([],[],lw=7,color='#257de0',label='Valid-time interval of the version (available capacity 0 MW)')
+ax[0].plot([],[],marker='v',ls='',ms=8,color='#f47230',label='Publication time of the version')
+ax[0].legend(frameon=False,fontsize=8,loc='upper right',ncol=1); ax[0].set_title('(a) Message versions of one forced-outage event',loc='left',fontsize=10)
+ax[1].step(d.h,d.aex,where='post',lw=2,color='#257de0',label='Available capacity, ex post')
+ax[1].step(d.h,d.art,where='post',lw=2,color='#f47230',ls='--',label='Available capacity, real time')
+ax[1].fill_between(d.h,0,d.g.fillna(0),step='post',color='#00b894',alpha=0.35,lw=0,label='Actual generation')
+ax[1].set_ylabel('MW'); ax[1].set_ylim(0,K*1.25); ax[1].legend(frameon=False,fontsize=8,loc='upper right',ncol=3)
+ax[1].set_title(f'(b) Hourly availability and generation, hard-coal unit ({K:.0f} MW installed)',loc='left',fontsize=10)
+ax[1].xaxis.set_major_formatter(mdates.DateFormatter('%d %b')); ax[1].set_xlim(pd.Timestamp(t0),pd.Timestamp(t1))
+plt.tight_layout(); plt.savefig('fig/fig2_example.png',dpi=200)
+print(v.to_string()); print(d[(d.aex!=d.art)].to_string())
